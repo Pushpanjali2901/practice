@@ -1,0 +1,11 @@
+build:
+  version: 3.3.0
+
+cards:
+  message: "Welcome to the Back cards related production APIs"
+  contactDetails:
+    name: "Pushpanjali Gupta - Product Manager"
+    email: "pushpanjali.gupta@gmail.com"
+  onCallSupport:
+    - (555) 555-1273
+    - (555) 555-1274

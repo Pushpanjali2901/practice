@@ -1,0 +1,11 @@
+build:
+  version: 2.2.0
+
+loans:
+  message: "Welcome to the Back loans related qa APIs"
+  contactDetails:
+    name: "Pushpanjali Gupta - Developer"
+    email: "pushpanjali.gupta@gmail.com"
+  onCallSupport:
+    - (666) 555-1276
+    - (666) 555-1277

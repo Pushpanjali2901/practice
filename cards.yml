@@ -1,0 +1,11 @@
+build:
+  version: 3.1.0
+
+cards:
+  message: "Welcome to the Back cards related local APIs"
+  contactDetails:
+    name: "Pushpanjali Gupta - Developer"
+    email: "pushpanjali.gupta@gmail.com"
+  onCallSupport:
+    - (555) 555-1278
+    - (555) 555-1279

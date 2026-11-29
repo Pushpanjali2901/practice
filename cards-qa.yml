@@ -1,0 +1,11 @@
+build:
+  version: 3.2.0
+
+cards:
+  message: "Welcome to the Back cards related qa APIs"
+  contactDetails:
+    name: "Pushpanjali Gupta - Developer"
+    email: "pushpanjali.gupta@gmail.com"
+  onCallSupport:
+    - (555) 555-1276
+    - (555) 555-1277

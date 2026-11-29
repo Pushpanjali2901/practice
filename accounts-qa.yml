@@ -1,0 +1,11 @@
+build:
+  version: 2.0
+
+accounts:
+  message: "Welcome to the Back accounts related qa APIs"
+  contactDetails:
+    name: "Pushpanjali Gupta - Developer"
+    email: "pushpanjali.gupta@gmail.com"
+  onCallSupport:
+    - (555) 555-1234
+    - (555) 555-1235

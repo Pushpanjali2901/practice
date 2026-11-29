@@ -1,0 +1,11 @@
+build:
+  version: 2.3.0
+
+loans:
+  message: "Welcome to the Back loans related production APIs"
+  contactDetails:
+    name: "Pushpanjali Gupta - Product Manager"
+    email: "pushpanjali.gupta@gmail.com"
+  onCallSupport:
+    - (666) 555-1274
+    - (666) 555-1275
