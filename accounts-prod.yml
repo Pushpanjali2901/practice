@@ -2,7 +2,7 @@ build:
   version: 3.0
 
 accounts:
-  message: "Welcome to the Back accounts related production APIs"
+  message: "Welcome to the Back accounts related production/Live APIs"
   contactDetails:
     name: "Pushpanjali Gupta - Product Manager"
     email: "pushpanjali.gupta@gmail.com"
