@@ -2,9 +2,9 @@ build:
   version: 3.3.0
 
 cards:
-  message: "Welcome to the Back cards related webhook APIs"
+  message: "Welcome to the Back cards related webhooks APIs...."
   contactDetails:
-    name: "Pushpanjali Gupta - Product Manager"
+    name: "Pushpanjali Gupta - Product Managerrr"
     email: "pushpanjali.gupta@gmail.com"
   onCallSupport:
     - (555) 555-1273
