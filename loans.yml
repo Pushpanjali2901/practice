@@ -2,7 +2,7 @@ build:
   version: 2.1.0
 
 loans:
-  message: "Welcome to the Back loans related local APIs"
+  message: "Welcome to the Back loans related docker APIs"
   contactDetails:
     name: "Pushpanjali Gupta - Developer"
     email: "pushpanjali.gupta@gmail.com"
