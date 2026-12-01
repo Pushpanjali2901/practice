@@ -4,7 +4,7 @@ build:
 accounts:
   message: "Welcome to the Back accounts related local APIs"
   contactDetails:
-    name: "Pushpanjali Gupta - Developer"
+    name: "Pushpanjali Gupta - Backend Developer"
     email: "pushpanjali.gupta@gmail.com"
   onCallSupport:
     - (555) 555-1234
